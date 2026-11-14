@@ -1,0 +1,49 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example environment configuration
+!.env.example
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Vector database index
+vector_store/*.index
+
+# Uploaded temporary images
+backend/uploads/
+
+# React dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
